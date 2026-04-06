@@ -1,0 +1,78 @@
+{
+  "name": "J. Mohamed Fahim",
+  "role": "First-Year Software Engineering Student",
+  "tagline": "Curious builder exploring code, logic, and real-world problem solving",
+  
+  "about": "I am a first-year Integrated M.Tech Software Engineering student at VIT Vellore with a strong curiosity for technology and problem-solving. I enjoy learning programming fundamentals and applying them to practical scenarios through projects. I am particularly interested in software development, data structures, and building efficient solutions. I am currently focused on strengthening my coding skills and exploring real-world applications of software engineering.",
+
+  "skills": {
+    "Programming": ["C", "Python (Basics)"],
+    "Core Concepts": ["Data Structures (Basics)", "Problem Solving", "Algorithms (Intro)"],
+    "Software Engineering": ["Basic OOP Concepts", "Debugging", "Logic Building"],
+    "Tools": ["Git", "GitHub", "VS Code"]
+  },
+
+  "projects": [
+    {
+      "title": "Student Record Management System",
+      "problem": "Managing student data manually is inefficient and error-prone.",
+      "solution": "Developed a C-based system to store, update, and retrieve student records using file handling.",
+      "tech": ["C", "File Handling"],
+      "metrics": "Handles multiple student records with efficient retrieval",
+      "links": {
+        "code": "https://github.com/mdfahim1523",
+        "demo": null,
+        "case_study": null
+      },
+      "impact": "Strengthened understanding of file handling and structured programming."
+    },
+    {
+      "title": "Snake Pattern Matrix Generator",
+      "problem": "Understanding 2D array traversal patterns can be challenging for beginners.",
+      "solution": "Built a program to generate and display matrix elements in a snake pattern.",
+      "tech": ["C"],
+      "metrics": "Successfully implemented pattern logic for various matrix sizes",
+      "links": {
+        "code": "https://github.com/mdfahim1523",
+        "demo": null,
+        "case_study": null
+      },
+      "impact": "Improved problem-solving and array manipulation skills."
+    },
+    {
+      "title": "Basic Calculator CLI Tool",
+      "problem": "Need for a simple command-line calculator for quick operations.",
+      "solution": "Created a CLI-based calculator supporting basic arithmetic operations.",
+      "tech": ["C"],
+      "metrics": "Supports addition, subtraction, multiplication, and division",
+      "links": {
+        "code": "https://github.com/mdfahim1523",
+        "demo": null,
+        "case_study": null
+      },
+      "impact": "Built strong fundamentals in user input handling and logic building."
+    }
+  ],
+
+  "education": {
+    "degree": "Integrated M.Tech in Software Engineering",
+    "institution": "VIT Vellore",
+    "details": [
+      "Currently in first year",
+      "Building strong foundation in programming and software engineering",
+      "Actively working on coding practice and mini projects"
+    ]
+  },
+
+  "now": [
+    "Learning Data Structures and Algorithms",
+    "Improving problem-solving skills through coding practice",
+    "Building beginner-friendly software projects"
+  ],
+
+  "contact": {
+    "email": "mohamedfahimj23@gmail.com",
+    "github": "https://github.com/mdfahim1523",
+    "linkedin": "https://www.linkedin.com/in/mohamed-fahim-8628a2376"
+  }
+}

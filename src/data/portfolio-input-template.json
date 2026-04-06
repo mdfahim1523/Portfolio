@@ -1,0 +1,42 @@
+{
+  "name": "YOUR_FULL_NAME",
+  "role": "YOUR_ROLE_OR_TITLE",
+  "tagline": "A_SHORT_TAGLINE_THAT_DESCRIBES_YOU",
+  "about": "YOUR_BIO_PARAGRAPH",
+  "skills": {
+    "CATEGORY_1": ["Skill1", "Skill2"],
+    "CATEGORY_2": ["Skill3", "Skill4"],
+    "CATEGORY_3": ["Skill5", "Skill6"],
+    "Tools": ["Tool1", "Tool2"]
+  },
+  "projects": [
+    {
+      "title": "PROJECT_NAME",
+      "problem": "WHAT_PROBLEM_DOES_IT_SOLVE",
+      "solution": "HOW_DID_YOU_SOLVE_IT",
+      "tech": ["TECH_STACK_USED"],
+      "metrics": "MEASURABLE_RESULTS",
+      "links": {
+        "code": "GITHUB_REPO_URL",
+        "demo": "DEMO_URL_OR_NULL",
+        "case_study": "CASE_STUDY_URL_OR_NULL"
+      },
+      "impact": "IMPACT_OF_THE_PROJECT"
+    }
+  ],
+  "education": {
+    "degree": "YOUR_DEGREE",
+    "institution": "YOUR_UNIVERSITY_OR_SCHOOL",
+    "details": ["POINT_1", "POINT_2"]
+  },
+  "now": [
+    "CURRENT_ACTIVITY_1",
+    "CURRENT_ACTIVITY_2",
+    "CURRENT_ACTIVITY_3"
+  ],
+  "contact": {
+    "email": "YOUR_EMAIL",
+    "github": "YOUR_GITHUB_URL",
+    "linkedin": "YOUR_LINKEDIN_URL"
+  }
+}
