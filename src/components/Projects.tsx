@@ -33,7 +33,7 @@ export const Projects = () => {
                 <a href={project.links.code} className="p-2 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-accent hover:text-white transition-all">
                   <Github size={20} />
                 </a>
-                <a href={project.links.demo} className="p-2 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-accent hover:text-white transition-all">
+                <a href={project.links.demo || "#"} className="p-2 bg-slate-100 dark:bg-slate-800 rounded-full hover:bg-accent hover:text-white transition-all">
                   <ExternalLink size={20} />
                 </a>
               </div>
