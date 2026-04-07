@@ -61,7 +61,17 @@
       "Currently in first year",
       "Building strong foundation in programming and software engineering",
       "Actively working on coding practice and mini projects"
-    ]
+    ],
+    "12th": {
+      "school": "BHAARATH PUBLIC SCHOOL",
+      "percentage": "92%",
+      "board": "CBSE"
+    },
+    "10th": {
+      "school": "BHAARATH PUBLIC SCHOOL",
+      "percentage": "92%",
+      "board": "CBSE"
+    }
   },
 
   "now": [
