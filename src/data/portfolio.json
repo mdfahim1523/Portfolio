@@ -40,17 +40,17 @@
       "impact": "Improved problem-solving and array manipulation skills."
     },
     {
-      "title": "Basic Calculator CLI Tool",
-      "problem": "Need for a simple command-line calculator for quick operations.",
-      "solution": "Created a CLI-based calculator supporting basic arithmetic operations.",
-      "tech": ["C"],
-      "metrics": "Supports addition, subtraction, multiplication, and division",
+      "title": "Real-Time Sentiment Analysis",
+      "problem": "Need to analyze sentiment from live text data in real-time.",
+      "solution": "Built a web application that performs sentiment analysis using machine learning with real-time updates via WebSocket.",
+      "tech": ["Python", "Flask", "HTML/CSS", "JavaScript", "WebSocket"],
+      "metrics": "Provides instant sentiment feedback on user input",
       "links": {
-        "code": "https://github.com/mdfahim1523",
+        "code": "https://github.com/mdfahim1523/Real-Time-Sentiment-Analysis",
         "demo": null,
         "case_study": null
       },
-      "impact": "Built strong fundamentals in user input handling and logic building."
+      "impact": "Gained hands-on experience with Flask, ML models, and real-time web communication."
     }
   ],
 
